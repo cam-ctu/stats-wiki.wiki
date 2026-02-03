@@ -1,6 +1,3 @@
-<li>
-<item> R </item>
-<item> Git </item>
-
-</li>
-
+* [R](R)
+* [SAS](SAS)
+* [Other](SAS)
