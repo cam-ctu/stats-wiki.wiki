@@ -1,6 +1,6 @@
-* [](R)
-* [](SAS)
-* [](git github)
-* [](general IT)
-* [](RedCap)
-* [](MACRO)
+<li>
+<item> R </item>
+<item> Git </item>
+
+</li>
+
