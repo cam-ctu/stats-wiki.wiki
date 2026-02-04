@@ -1,5 +1,7 @@
 #create _footer
 # go through each sub folder and put in a link
+# file links replaces spaces with "-"
+# rule to exclude non-page folders?
 folder_names <- list.dirs(full.names = FALSE, recursive = FALSE)
 folder_names <- folder_names[!startsWith(folder_names, ".")]
 folder_names <- folder_names[!startsWith(folder_names, "_")]
@@ -20,6 +22,5 @@ for (folder in folder_names) {
   writeLines(sidebar, file.path(folder,"_Sidebar.md"))
 }
 
-# file links replaces spaces with "-"
-# rule to exclude non-page folders?
+
 
