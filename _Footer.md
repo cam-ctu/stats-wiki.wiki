@@ -1,1 +1,6 @@
-[home](home) [R](R) [SAS](SAS) [Git](Git) [IT](IT) [DataManagement](DataManagement)
+- [home](home) 
+- [R](R) 
+- [SAS](SAS) 
+- [Git](Git) 
+- [IT](IT) 
+- [DataManagement](DataManagement)
