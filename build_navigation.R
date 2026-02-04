@@ -2,7 +2,7 @@
 # go through each sub folder and put in a link
 # file links replaces spaces with "-"
 # rule to exclude non-page folders?
-if( Sys.getenv("GITHUB_ACTIONS") ){ setwd("wiki")}
+if ( Sys.getenv("GITHUB_ACTIONS") ) { setwd("wiki")}
 folder_names <- list.dirs(full.names = FALSE, recursive = FALSE)
 folder_names <- folder_names[!startsWith(folder_names, ".")]
 folder_names <- folder_names[!startsWith(folder_names, "_")]
