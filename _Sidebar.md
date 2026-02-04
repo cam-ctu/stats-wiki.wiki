@@ -1,9 +1,3 @@
-* <details> <summary>[R](R) </summary>
-
-* [cctu package](cctu-package)
-* [eudract package](eudract-package)
-* [Rocker](Rocker)
-
-</details>
+* [R](R)
 * [SAS](SAS)
 * [Other](SAS)
