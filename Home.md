@@ -27,7 +27,7 @@ I've decided on a 3-level hierarchical structure, which is how the underlying fo
 
 The navigation in the footers and sidebars is auto-generated using a github action run from the parent [repository](https://github.com/cam-ctu/stats-wiki) and the "build_navigation.R" script kept within the wiki repository. It is very dependent on respecting the structure above. 
 
-So to create a new page or topic,  you have to locally clone the wiki repository `https://github.com/cam-ctu/stats-wiki.wiki.git`,  and then create new folders and/or files. Commit the changes in git and push back to github.  The navigation should get automatically updated.
+So to create a new page or topic,  you have to locally clone the wiki repository `https://github.com/cam-ctu/stats-wiki.wiki.git`,  and then create new folders and/or files. A local copy is present on the university drive at "V:\STATISTICS\NON STUDY FOLDER\Guidelines\stats-wiki.wiki". Commit the changes in git and push back to github.  The navigation should get automatically updated.
 
 
 
