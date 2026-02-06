@@ -12,6 +12,11 @@ It is intended to be structured to have at most 3 levels, with this single page 
 Simply ensure with the admin that you have been given write permissions.  Then you can directly click on the "edit" button to make changes to any existing page.  This is definitely what we want you to do to improve the explanation or add details or...
 
 Creating entirely new pages, or groups of pages as a topic is more involved. 
+Suggest to use the functions in the "tools.R" file  `make_page()` and `make_topic()` as these 
+will make checks and create the required folders and files using a `.template.md` file. 
+All within a local version of the repository. 
+
+But if you want to do this manually read on. 
 
 I've decided on a 3-level hierarchical structure, which is how the underlying folder structure is set up
 
