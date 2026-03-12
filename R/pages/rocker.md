@@ -15,7 +15,7 @@ of packages .
 
 1. [docker desktop](https://www.docker.com/products/docker-desktop/) Download docker desktop and setup and run
 2. on a local drive create a "docker" folder. Make sure this is not being synched by onedrive or anything else.
-3. create .../docker/.config/rstudio .  This allows you to save the configuration of rstudio.
+3. create `.../docker/.config/rstudio` .  This allows you to save the configuration of rstudio.
 4. copy into docker folder the two attached files  `compose.yaml` and `.env` from `/mnt/uni/STATISTICS/NON STUDY FOLDER/Software/docker`
 5. edit `.env` with your userid and password,
 6. edit compose.yaml from line 20 . This creates links from "real" folders on the left of ":" to virtual ones inside the docker container. The docker folder you created in b)  is "/spare_not_backup/docker"  on my home PC, for example.  Don't change the STATISTCS or CCTU lines. Ensure the line for .config/rstudio is correct. You might want to add other links to your local drives. Don't bother about onedrive- I never use it. 
