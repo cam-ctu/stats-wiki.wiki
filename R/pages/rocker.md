@@ -1,15 +1,15 @@
 # Introduction
 
-We want to have a standardise installation of R/Rstudio to then be abel to test the 
-installation of this software, and also attemtp to standardise and test the set of add-on packages.
+We want to have a standardise installation of R/RStudio to then be able to test the 
+installation of this software, and also attempt to standardise and test the set of add-on packages.
 
 Docker is a tool to allow such standardised instance of software in general. 
 You have a docker desktop tool to all it to use your hardware, download an "image" file and then 
 run a "container". By magic you have in your browser the exact same software running.
 
-Rocker is apply this to R and Rstudio. A git repository exists that creates the images building R/Studio
-from scratch.   We have our own copy of this (which is used to update ours) with some tailor-made choices
-of packages .
+Rocker is apply this to R and RStudio. A git repository exists that creates the images building R/Studio
+from scratch. We have our own copy of this (which is used to update ours) with some tailor-made choices
+of packages.
 
 # Initial Setup
 
@@ -29,9 +29,9 @@ of packages .
 
 We use the last-but-one version of R.  So each time a new version comes up we need to update the image. 
 
-An announcement will be made to ensure that the [repository](https://github.com/cam-ctu/rocker_edit) is updated
+An announcement will be made to ensure that the [repository](https://github.com/cam-ctu/rocker_edit) is updated.
 
-At that point you need to
+At that point you need to:
 
 1. edit `compose.yaml` line 4 `image: shug0131/cctu:X.Y.Z` where X,Y,Z change. Currently it's 4.5.2 
 2. Command line in the docker folder
@@ -44,7 +44,7 @@ At that point you need to
 ## R Packages
 
 Now if you have used packages outside of the standard in-house set (so best to avoid if possible) then you will
-need to update them. We recommend usign `renv` package to manage this and keep your set of package versions reporducible.
+need to update them. We recommend using `renv` package to manage this and keep your set of package versions reproducible.
 
 See  /mnt/uni/STATISTICS/NON STUDY FOLDER/Guidelines/env_cctu.pdf for advice.
 
@@ -53,7 +53,7 @@ For each project that is using renv, follow these steps.
 * inside R run `> options("repos"=Sys.getenv("CRAN"))`  and copy that line in to `.Rprofile` file
 *  `> renv::install()`
 * `> renv::snapshot()`
-* check if anythign else is suggest with `> renv::status()`
+* check if anything else is suggest with `> renv::status()`
 
 # Maintenance of repository
 
@@ -63,22 +63,21 @@ On a regular basis over night  it
 
 * checks across various inputs for different version changes
 * checks if the parent [rocker](https://github.com/rocker-org/rocker-versioned2) has changed
-* If any thing has changed,  then it will create a pull request to check if you want to accept the changes
+* If any thing has changed, then it will create a pull request to check if you want to accept the changes
 Look at the files that have changed and in most cases just accept it. Simon get's emailed notifications of these steps.
 * Images will be rebuilt as needed through github actions
 * A few of the scripts copied from [rocker](https://github.com/rocker-org/rocker-versioned2) are edited to produce our in-house version
 So do be aware of this by looking at [repo update](https://github.com/cam-ctu/rocker_edit/blob/master/.github/workflows/repo_update.yml) to see
 which files have `-master` or `-edit` appended. And then consider if you need to make manual edits.
-* Sometimes bugs arise, in the github actions,  so compare to see what is happening in the [rocker](https://github.com/rocker-org/rocker-versioned2) actions
-and maybe raise issues
+* Sometimes bugs arise, in the github actions, so compare to see what is happening in the [rocker](https://github.com/rocker-org/rocker-versioned2) actions and maybe raise issues.
 
 # Testing of R
 
 We test each version of the in-house image, by running all the installation test that are possible. This happens in a github repository
-[testing repo](https://github.com/cam-ctu/rocker_uat) by wokflow actions.
-It should check for any updates overnight.  However it will stop doing this if nothing changes for 60 days. So do check and manually run them if needed
+[testing repo](https://github.com/cam-ctu/rocker_uat) by workflow actions.
+It should check for any updates overnight.  However it will stop doing this if nothing changes for 60 days. So do check and manually run them if needed.
 
-The output is this website to record all teh testing and its results
+The output is this website to record all the testing and its results
 
 [Rocker UAT](https://cam-ctu.github.io/rocker_uat/default.html)
 
