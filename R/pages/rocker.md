@@ -27,7 +27,7 @@ of packages .
 
 ## Docker Image
 
-We use the last-but-on version of R.  So each time a new version comes up we need to update the image. 
+We use the last-but-one version of R.  So each time a new version comes up we need to update the image. 
 
 An announcement will be made to ensure that the [repository](https://github.com/cam-ctu/rocker_edit) is updated
 
@@ -64,11 +64,11 @@ On a regular basis over night  it
 * checks across various inputs for different version changes
 * checks if the parent [rocker](https://github.com/rocker-org/rocker-versioned2) has changed
 * If any thing has changed,  then it will create a pull request to check if you want to accept the changes
-Look at the files that have changed and in most cases just accept it. 
+Look at the files that have changed and in most cases just accept it. Simon get's emailed notifications of these steps.
 * Images will be rebuilt as needed through github actions
 * A few of the scripts copied from [rocker](https://github.com/rocker-org/rocker-versioned2) are edited to produce our in-house version
 So do be aware of this by looking at [repo update](https://github.com/cam-ctu/rocker_edit/blob/master/.github/workflows/repo_update.yml) to see
-which files have `-master` or `-edit` appended.
+which files have `-master` or `-edit` appended. And then consider if you need to make manual edits.
 * Sometimes bugs arise, in the github actions,  so compare to see what is happening in the [rocker](https://github.com/rocker-org/rocker-versioned2) actions
 and maybe raise issues
 
