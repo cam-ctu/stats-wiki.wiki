@@ -13,17 +13,19 @@ of packages .
 
 # Initial Setup
 
-    1.  https://www.docker.com/products/docker-desktop/   download docker desktop and setup and run
-    2. on a local drive create a "docker" folder.  Make sure this is not being synched by onedrive or anything else. 
-    3. create  .../docker/.config/rstudio .  This allows you to save the configuration of rstudio.
-    4. copy into docker folder the two attached files  compose.yaml and .env from /mnt/uni/STATISTICS/NON STUDY FOLDER/Software/docker
-    5. edit .env with your userid and password,
-    6. edit compose.yaml from line 20 .  This creates links from "real" folders on the left of ":"  to virtual ones inside the docker container.  The docker folder you created in b)  is "/spare_not_backup/docker"  on my home PC, for example.  Don't change the STATISTCS or CCTU lines. Ensure the line for .config/rstudio is correct. You might want to add other links to your local drives. Don't bother about onedrive- I never use it. 
-    7. launch a command line inside the docker folder and run `> docker compose up -d`
-    8. after an initial download go to a browser and the page localhost:8787
+1. [docker desktop](https://www.docker.com/products/docker-desktop/) Download docker desktop and setup and run
+2. on a local drive create a "docker" folder. Make sure this is not being synched by onedrive or anything else.
+3. create .../docker/.config/rstudio .  This allows you to save the configuration of rstudio.
+4. copy into docker folder the two attached files  `compose.yaml` and `.env` from `/mnt/uni/STATISTICS/NON STUDY FOLDER/Software/docker`
+5. edit `.env` with your userid and password,
+6. edit compose.yaml from line 20 . This creates links from "real" folders on the left of ":" to virtual ones inside the docker container. The docker folder you created in b)  is "/spare_not_backup/docker"  on my home PC, for example.  Don't change the STATISTCS or CCTU lines. Ensure the line for .config/rstudio is correct. You might want to add other links to your local drives. Don't bother about onedrive- I never use it. 
+7. launch a command line inside the docker folder and run `> docker compose up -d`
+8. after an initial download go to a browser and the page localhost:8787
 
 
 # Updating versions
+
+## Docker Image
 
 We use the last-but-on version of R.  So each time a new version comes up we need to update the image. 
 
@@ -31,12 +33,15 @@ An announcement will be made to ensure that the [repository](https://github.com/
 
 At that point you need to
 
-    1. edit compose.yaml   line 4  image: shug0131/cctu:X.Y.Z   ,  where X,Y,Z change. Currently it's 4.5.1  
-    2. Command line in the docker folder
+1. edit `compose.yaml` line 4 `image: shug0131/cctu:X.Y.Z` where X,Y,Z change. Currently it's 4.5.2 
+2. Command line in the docker folder
+
 ```
 > docker compose down 
 > docker compose up -d
 ```
+
+## R Packages
 
 Now if you have used packages outside of the standard in-house set (so best to avoid if possible) then you will
 need to update them. We recommend usign `renv` package to manage this and keep your set of package versions reporducible.
