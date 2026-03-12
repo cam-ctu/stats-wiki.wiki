@@ -1,0 +1,80 @@
+# Introduction
+
+We want to have a standardise installation of R/Rstudio to then be abel to test the 
+installation of this software, and also attemtp to standardise and test the set of add-on packages.
+
+Docker is a tool to allow such standardised instance of software in general. 
+You have a docker desktop tool to all it to use your hardware, download an "image" file and then 
+run a "container". By magic you have in your browser the exact same software running.
+
+Rocker is apply this to R and Rstudio. A git repository exists that creates the images building R/Studio
+from scratch.   We have our own copy of this (which is used to update ours) with some tailor-made choices
+of packages .
+
+# Initial Setup
+
+    1.  https://www.docker.com/products/docker-desktop/   download docker desktop and setup and run
+    2. on a local drive create a "docker" folder.  Make sure this is not being synched by onedrive or anything else. 
+    3. create  .../docker/.config/rstudio .  This allows you to save the configuration of rstudio.
+    4. copy into docker folder the two attached files  compose.yaml and .env from /mnt/uni/STATISTICS/NON STUDY FOLDER/Software/docker
+    5. edit .env with your userid and password,
+    6. edit compose.yaml from line 20 .  This creates links from "real" folders on the left of ":"  to virtual ones inside the docker container.  The docker folder you created in b)  is "/spare_not_backup/docker"  on my home PC, for example.  Don't change the STATISTCS or CCTU lines. Ensure the line for .config/rstudio is correct. You might want to add other links to your local drives. Don't bother about onedrive- I never use it. 
+    7. launch a command line inside the docker folder and run `> docker compose up -d`
+    8. after an initial download go to a browser and the page localhost:8787
+
+
+# Updating versions
+
+We use the last-but-on version of R.  So each time a new version comes up we need to update the image. 
+
+An announcement will be made to ensure that the [repository](https://github.com/cam-ctu/rocker_edit) is updated
+
+At that point you need to
+
+    1. edit compose.yaml   line 4  image: shug0131/cctu:X.Y.Z   ,  where X,Y,Z change. Currently it's 4.5.1  
+    2. Command line in the docker folder
+```
+> docker compose down 
+> docker compose up -d
+```
+
+Now if you have used packages outside of the standard in-house set (so best to avoid if possible) then you will
+need to update them. We recommend usign `renv` package to manage this and keep your set of package versions reporducible.
+
+See  /mnt/uni/STATISTICS/NON STUDY FOLDER/Guidelines/env_cctu.pdf for advice.
+
+For each project that is using renv, follow these steps.
+
+* inside R run `> options("repos"=Sys.getenv("CRAN"))`  and copy that line in to `.Rprofile` file
+*  `> renv::install()`
+* `> renv::snapshot()`
+* check if anythign else is suggest with `> renv::status()`
+
+# Maintenance of repository
+
+Looking after the [rocker edit](https://github.com/cam-ctu/rocker_edit) is best done by looking at the repository itself.
+
+On a regular basis over night  it
+
+* checks across various inputs for different version changes
+* checks if the parent [rocker](https://github.com/rocker-org/rocker-versioned2) has changed
+* If any thing has changed,  then it will create a pull request to check if you want to accept the changes
+Look at the files that have changed and in most cases just accept it. 
+* Images will be rebuilt as needed through github actions
+* A few of the scripts copied from [rocker](https://github.com/rocker-org/rocker-versioned2) are edited to produce our in-house version
+So do be aware of this by looking at [repo update](https://github.com/cam-ctu/rocker_edit/blob/master/.github/workflows/repo_update.yml) to see
+which files have `-master` or `-edit` appended.
+* Sometimes bugs arise, in the github actions,  so compare to see what is happening in the [rocker](https://github.com/rocker-org/rocker-versioned2) actions
+and maybe raise issues
+
+# Testing of R
+
+We test each version of the in-house image, by running all the installation test that are possible. This happens in a github repository
+[testing repo](https://github.com/cam-ctu/rocker_uat) by wokflow actions.
+It should check for any updates overnight.  However it will stop doing this if nothing changes for 60 days. So do check and manually run them if needed
+
+The output is this website to record all teh testing and its results
+
+[Rocker UAT](https://cam-ctu.github.io/rocker_uat/default.html)
+
+
