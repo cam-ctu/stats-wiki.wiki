@@ -1,13 +1,13 @@
 # Introduction
 
-We want to have a standardise installation of R/RStudio to then be able to test the 
+We want to have a standardised installation of R/RStudio to then be able to test the 
 installation of this software, and also attempt to standardise and test the set of add-on packages.
 
-Docker is a tool to allow such standardised instance of software in general. 
-You have a docker desktop tool to all it to use your hardware, download an "image" file and then 
+Docker is a tool to allow such standardised instances of software in general. 
+You have a docker desktop tool to allow it to use your hardware, download an "image" file and then 
 run a "container". By magic you have in your browser the exact same software running.
 
-Rocker is apply this to R and RStudio. A git repository exists that creates the images building R/Studio
+Rocker is applying this general approach to R and RStudio. A git repository exists that creates the images building R/Studio
 from scratch. We have our own copy of this (which is used to update ours) with some tailor-made choices
 of packages.
 
@@ -43,10 +43,10 @@ At that point you need to:
 
 ## R Packages
 
-Now if you have used packages outside of the standard in-house set (so best to avoid if possible) then you will
+Now if you have used packages outside of the standard in-house set-up (so best to avoid if possible) then you will
 need to update them. We recommend using `renv` package to manage this and keep your set of package versions reproducible.
 
-See  /mnt/uni/STATISTICS/NON STUDY FOLDER/Guidelines/env_cctu.pdf for advice.
+See  /mnt/uni/STATISTICS/NON STUDY FOLDER/Guidelines/renv_cctu.pdf for advice.
 
 For each project that is using renv, follow these steps.
 
@@ -57,7 +57,7 @@ For each project that is using renv, follow these steps.
 
 # Maintenance of repository
 
-Looking after the [rocker edit](https://github.com/cam-ctu/rocker_edit) is best done by looking at the repository itself.
+Looking after the [rocker edit](https://github.com/cam-ctu/rocker_edit) is best done by looking at the repository itself to understand how it works.
 
 On a regular basis over night  it
 
