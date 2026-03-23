@@ -23,6 +23,8 @@ of packages.
 8. launch a command line inside the docker folder and run `> docker compose up -d`
 9. after an initial download go to a browser and the page localhost:8787
 
+Comment,  if you get something wrong with the mounting of drives,  then likely you are going to have to delete the container totally and start again. If you keep trying to connect, with an old faulty mount,  even if you correct everything, then it will stick with the faulty one and fail. There is no helpful error message to explain this.  Hence needing to delete.
+
 
 # Updating versions
 
