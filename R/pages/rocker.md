@@ -19,8 +19,9 @@ of packages.
 4. copy into docker folder the two attached files  `compose.yaml` and `.env` from `/mnt/uni/STATISTICS/NON STUDY FOLDER/Software/docker`
 5. edit `.env` with your userid and password,
 6. edit compose.yaml from line 20 . This creates links from "real" folders on the left of ":" to virtual ones inside the docker container. The docker folder you created in b)  is "/spare_not_backup/docker"  on my home PC, for example.  Don't change the STATISTCS or CCTU lines. Ensure the line for .config/rstudio is correct. You might want to add other links to your local drives. Don't bother about onedrive- I never use it. 
-7. launch a command line inside the docker folder and run `> docker compose up -d`
-8. after an initial download go to a browser and the page localhost:8787
+7. If working remotely, ensure that the Cambridge University VPN is connected.
+8. launch a command line inside the docker folder and run `> docker compose up -d`
+9. after an initial download go to a browser and the page localhost:8787
 
 
 # Updating versions
