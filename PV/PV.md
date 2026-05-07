@@ -1,0 +1,16 @@
+Pharmacovigilance
+
+Historically there has been a lot of confusions. We collect safety data twice over.
+
+* Once to send to the regulatory PV team to meet live trial reporting requirements
+* Also in the main study database to provide mid-trial and final stats reports
+
+A logical method would be to collect it once into one database and use this for both purposes. But this has never happened
+
+The main study database  normally needs far less detail, as we just count people. Ocaissionaly we count the number of times they repeatedly get a safety event. 
+
+We often use MedDRA  dictionary,  which is a coding system to convert from uncontrollede free text descriptions to a choose from a dictionary. 
+
+
+
+[MedDRA](medra)
