@@ -13,4 +13,4 @@ We often use MedDRA  dictionary,  which is a coding system to convert from uncon
 
 
 
-[MedDRA](medra)
+[MedDRA](meddra)

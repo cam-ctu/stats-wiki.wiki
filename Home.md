@@ -13,7 +13,7 @@ Simply ensure with the admin that you have been given write permissions. Then yo
 
 Creating entirely new pages, or groups of pages as a topic is more involved. 
 Suggest to use the functions in the "tools.R" file  `make_page()` and `make_topic()` as these 
-will make checks and create the required folders and files using a `.template.md` file. 
+will make checks and create the required folders and files using a `.template.md` file. Any changes to the footer or top level sidebar need to be done manually, if you create a new topic.
 All within a local version of the repository. 
 
 But if you want to do this manually read on. 
