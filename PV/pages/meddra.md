@@ -8,9 +8,17 @@ Give instructions
 Website for the actual medDRA coding:
 [medDRA Web Based Browser](https://tools.meddra.org/wbb/)
 
+Institutional ID and password (which changes yearly) are supplied by the **PV team** at CCTU.
+
+# Local copy of the MedDRA Dictionary
+
+Latest and past copy of the MedDRA Dictionary can be found on the group drive:
+"V:\STATISTICS\NON STUDY FOLDER\MedDRA"
+
 # Downloading The MedDRA Dictionary
 
 Instructions for downloading the **MedDRA dictionary** from the official MedDRA website.
+This allows a local copy of the dictionary to be stored on the group drive and used in analysis code.
 
 ## Prerequisites
 
