@@ -9,7 +9,8 @@ A logical method would be to collect it once into one database and use this for 
 
 The main study database  normally needs far less detail, as we just count people. Occasionally we count the number of times they repeatedly get a safety event.
 
-We often use MedDRA dictionary (Medical Dictionary for Regulatory Activities), which is a coding system to convert from uncontrolled free text descriptions to a choose from a dictionary.
+## MedDRA
 
+We often use MedDRA dictionary (Medical Dictionary for Regulatory Activities), which is a coding system to convert from uncontrolled free text descriptions to a choose from a dictionary.
 
 [MedDRA](meddra)
