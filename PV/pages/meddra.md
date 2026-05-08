@@ -5,7 +5,9 @@ Give instructions
 
 # The MedDRA Web Based Browser
 
-MedDRA stands for Medical Dictionary for Regulatory Activities. The official styling is MedDRA.
+MedDRA stands for Medical Dictionary for Regulatory Activities. 
+The official styling is MedDRA.
+
 Website for the actual medDRA coding:
 [medDRA Web Based Browser](https://tools.meddra.org/wbb/)
 
