@@ -4,7 +4,7 @@ Give instructions
 * How to update the version of the dictionary
 
 Website for the actual medDRA coding:
-[medDRA](https://tools.meddra.org/wbb/)
+[medDRA Web Based Browser](https://tools.meddra.org/wbb/)
 
 
 [link](link)
