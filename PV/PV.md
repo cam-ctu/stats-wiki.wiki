@@ -1,4 +1,4 @@
-Pharmacovigilance
+#Pharmacovigilance
 
 Historically there has been a lot of confusions. We collect safety data twice over.
 
