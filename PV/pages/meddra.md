@@ -37,12 +37,12 @@ Please note that the unzip password changes with each new MedDRA release/version
 
 ## Download Steps
 
-1. Go to the official [MedDRA MSSO website](https://www.meddra.org/software-packages)
-2. Navigate to **Downloads** / **Software Packages**.
-3. Log in using the MedDRA ID and password supplied by PV.
-4. Select the required MedDRA version.
-5. Select the required language package.
-6. Download the release package to the approved project location.
+1. Go to the official [MedDRA MSSO website](https://www.meddra.org/software-packages) download page (use the direct link provided, as I couldn't spot the tab "Software" on the website.
+2. Log in using the MedDRA ID and password supplied by PV.
+3. Scroll down to section **MedDRA Version Releases**.
+4. Select the required MedDRA version and desired language package (usually English).
+5. Download the release package. A password protected zip file will automatically download.
+6. Save to the group drive location: "V:\STATISTICS\NON STUDY FOLDER\MedDRA"
 7. Extract the package using the version-specific unzip password.
 
 ## Checks
