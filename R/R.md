@@ -1,4 +1,4 @@
-guidance on using R
+Guidance on using R:
 
 * cctu package
 * eudract package
