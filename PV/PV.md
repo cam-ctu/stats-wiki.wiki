@@ -11,6 +11,6 @@ The main study database  normally needs far less detail, as we just count people
 
 ## MedDRA
 
-We often use MedDRA dictionary (Medical Dictionary for Regulatory Activities), which is a coding system to convert from uncontrolled free text descriptions to standardised codes and text chosen from a dictionary.
+We often use the **MedDRA dictionary** (Medical Dictionary for Regulatory Activities), a coding system used to convert uncontrolled free-text descriptions into standardised terms and codes selected from a controlled dictionary.
 
 [MedDRA](meddra)
