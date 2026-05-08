@@ -5,6 +5,7 @@ Give instructions
 
 # The MedDRA Web Based Browser
 
+MedDRA stands for Medical Dictionary for Regulatory Activities. The official styling is MedDRA.
 Website for the actual medDRA coding:
 [medDRA Web Based Browser](https://tools.meddra.org/wbb/)
 
@@ -13,6 +14,7 @@ Institutional ID and password (which changes yearly) are supplied by the **PV te
 # Local copy of the MedDRA Dictionary
 
 Latest and past copy of the MedDRA Dictionary can be found on the group drive:
+
 "V:\STATISTICS\NON STUDY FOLDER\MedDRA"
 
 # Downloading The MedDRA Dictionary
