@@ -10,15 +10,12 @@ Website for the actual medDRA coding:
 
 # Downloading The MedDRA Dictionary
 
-## Purpose
-
 Instructions for downloading the **MedDRA dictionary** from the official MedDRA website.
-
-**MedDRA** = Medical Dictionary for Regulatory Activities.
 
 ## Prerequisites
 
-Credentials are supplied by the **PV team**:
+Credentials are supplied by the **PV team** at CCTU.
+Please note that the unzip password changes with each new MedDRA release/version. For previous or future versions, please send a request to the PV team and we will provide the updated unzip password details.
 
 - MedDRA ID
 - MedDRA password
