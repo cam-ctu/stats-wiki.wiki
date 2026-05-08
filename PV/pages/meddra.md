@@ -46,15 +46,6 @@ Please note that the unzip password changes with each new MedDRA release/version
 6. Save to the group drive location: "V:\STATISTICS\NON STUDY FOLDER\MedDRA"
 7. Extract the package using the version-specific unzip password supplied by PV.
 
-## Checks
-
-After extraction, confirm that:
-
-- The MedDRA version is correct.
-- The language package is correct.
-- The files extracted successfully.
-- The files are stored in the agreed secure location.
-
 ## Documentation
 
 Suggested wording:
