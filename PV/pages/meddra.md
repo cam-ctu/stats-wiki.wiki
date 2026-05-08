@@ -37,7 +37,7 @@ Please note that the unzip password changes with each new MedDRA release/version
 
 ## Download Steps
 
-1. Go to the official MedDRA MSSO website.
+1. Go to the official [MedDRA MSSO website](https://www.meddra.org/software-packages)
 2. Navigate to **Downloads** / **Software Packages**.
 3. Log in using the MedDRA ID and password supplied by PV.
 4. Select the required MedDRA version.
