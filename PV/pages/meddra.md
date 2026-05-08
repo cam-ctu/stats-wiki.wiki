@@ -8,14 +8,15 @@ Give instructions
 MedDRA stands for Medical Dictionary for Regulatory Activities. 
 The official styling is MedDRA.
 
-Website for the actual medDRA coding:
-[medDRA Web Based Browser](https://tools.meddra.org/wbb/)
+Official website: [medDRA](https://www.meddra.org/)
+
+Website for the Web Based Browser used for the actual medDRA coding: [medDRA Web Based Browser](https://tools.meddra.org/wbb/)
 
 Institutional ID and password (which changes yearly) are supplied by the **PV team** at CCTU.
 
 # Local copy of the MedDRA Dictionary
 
-Latest and past copy of the MedDRA Dictionary can be found on the group drive:
+Latest and past copies of the MedDRA Dictionary can be found on the group drive:
 
 "V:\STATISTICS\NON STUDY FOLDER\MedDRA"
 
@@ -41,9 +42,9 @@ Please note that the unzip password changes with each new MedDRA release/version
 2. Log in using the MedDRA ID and password supplied by PV.
 3. Scroll down to section **MedDRA Version Releases**.
 4. Select the required MedDRA version and desired language package (usually English).
-5. Download the release package. A password protected zip file will automatically download.
+5. Download the release package. A password protected zip file will download automatically.
 6. Save to the group drive location: "V:\STATISTICS\NON STUDY FOLDER\MedDRA"
-7. Extract the package using the version-specific unzip password.
+7. Extract the package using the version-specific unzip password supplied by PV.
 
 ## Checks
 
