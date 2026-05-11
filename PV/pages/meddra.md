@@ -1,8 +1,8 @@
 This page gives instructions:
 
-* Link to the Web Based Browser of the dictionary
-* Where to find a local copy of the dictionary
-* How to update the version of the dictionary
+* a link to the Web Based Browser of the dictionary
+* where to find a local copy of the dictionary
+* how to update the version of the dictionary
 
 # The MedDRA Web Based Browser
 
