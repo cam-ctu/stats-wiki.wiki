@@ -1,5 +1,6 @@
-Give instructions
+This page gives instructions:
 
+* Link to the Web Based Browser of the dictionary
 * Where to find a local copy of the dictionary
 * How to update the version of the dictionary
 
@@ -10,7 +11,7 @@ The official styling is MedDRA.
 
 Official website: [medDRA](https://www.meddra.org/)
 
-Website for the Web Based Browser used for the actual medDRA coding: [medDRA Web Based Browser](https://tools.meddra.org/wbb/)
+Website of the Web Based Browser, used for the actual medDRA coding: [medDRA Web Based Browser](https://tools.meddra.org/wbb/)
 
 Institutional ID and password (which changes yearly) are supplied by the **PV team** at CCTU.
 
@@ -22,8 +23,7 @@ Latest and past copies of the MedDRA Dictionary can be found on the group drive:
 
 # Downloading The MedDRA Dictionary
 
-Instructions for downloading the **MedDRA dictionary** from the official MedDRA website.
-This allows a local copy of the dictionary to be stored on the group drive and used in analysis code.
+Follow this instructions to download a version of the **MedDRA dictionary** from the official MedDRA website. A new version of the dictionary is released twice a year (March and September). Downloading a local copy allows to store on the group drive latest and past versions used in stats analyses code.
 
 ## Prerequisites
 
