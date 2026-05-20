@@ -153,25 +153,45 @@ Don’t about the error, if you followed the steps correctly you see the new fil
 #7z --version
 
 #to get 7z extraction tool.
+
 ##DELETE THIS From the File once you have run .  You must not save the actual password value directly
+
 ##You can replace study in study_key with the name of the study for easy remembering 
+
 ##This example below is when you have encrypted file, use one if you just have one encrypted file
+
 #httr2::secret_encrypt("password_file1", "study_key1")
+
 #httr2::secret_encrypt("password_file2", "study_key2")
+
 ##DELETE DELETE DELETE #
+
 #copy the outputs into code that uses the "password_file1"  values
+
 #You can/must save the values of outputs from httr2::secret_encrypt()
+
 ##------ code to use in regular wokr  ----##
+
 ##You can first create a temporal directory if you are dealing with blinded data
+
 #tmp_dir <- tempdir()
+
 #cmd <- paste0("7z e -p\"", httr2::secret_decrypt("ZZZZZZ", "study_key1"), "\" -o",tmp_dir," '", normalizePath(filepath),"7zfilename'")
+
 ##This decrypts the encrypted file
+
 #system(cmd)
+
 #check the filenames created
+
 #dir(tmp_dir)
+
 #Read the dataset to your directory or temporal directory in case of blinded data
+
 #data <-read.csv(file=file.path(tmp_dir, "7zfilename"))
+
 ##Delete extracted files ASAP once they are read into R
+
 unlink(tmp_dir, recursive=TRUE)
 
 
