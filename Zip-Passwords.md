@@ -39,5 +39,143 @@ The output from the above command is show below.
 
 <img width="495" height="78" alt="image" src="https://github.com/user-attachments/assets/5542fafc-422e-4d1f-ac6f-4df372627f51" />
 
+**4. Step four** 
+
+* Copy the output from step 3 and replace where there is XXXX  in .Renviron as shown below
+
+<img width="724" height="241" alt="image" src="https://github.com/user-attachments/assets/9eb3f1c3-839e-41e3-b0ca-bb8fbf2e6f0e" />
+
+**5. Step five** 
+
+* Save the .Renviron close it.
+
+**6. Step six**
+
+The .Renviron file creates environment variables (https://en.wikipedia.org/wiki/Environment_variable)
+but only on in the background automatically when starting up R. You can manually set them with >Sys.setenv(study_key=”XXXX” ), or simply restart R.
+
+<img width="706" height="180" alt="image" src="https://github.com/user-attachments/assets/08aa9678-e882-4c0a-a0c1-894e21068a90" />
+
+**7. Step seven** 
+
+In the terminal window within R run the code below to get 7z extraction tools
+
+`sudo apt-get update`
+
+`sudo apt install p7zip-full`
+
+<img width="940" height="126" alt="image" src="https://github.com/user-attachments/assets/43f55a42-00d3-4e5e-bef8-870ee153b514" />
+
+
+**8. Step eight** 
+* Run this code by first replacing password with actual password for file in #this case, Password= PgThbytwquyvshg , and the key=study_key 
+
+#httr2::secret_encrypt("Password", "key") as shown below.
+
+`httr2::secret_encrypt("PgThbytwquyvshg ", "study_key")`
+
+#Output below. This breaks the password up into two parts: a string that you do save in code; plus a key string. The key string you create once and save in a special file that lives just on your PC.   If you put the two pieces together then the password is re-created. Delete from the File once you have run.  You must not save the actual password value directly.
+
+<img width="672" height="48" alt="image" src="https://github.com/user-attachments/assets/8e490bff-91b3-4ed9-a8f7-42a3b646182d" />
+
+**9. Step nine** 
+
+* Copy the output from the step 8 and replace where there is YYYY and replace key with phosphate_key in this “httr2::secret_decrypt("YYYYY", "key")”
+ 
+#Then run the code below to view the actual password for the encrypted file.
+
+`httr2::secret_decrypt("PuBdKrSVxb7Nw0KhXbihSE6gdQyYycVrTcUGKQ0hjA","study_key")`
+
+<img width="940" height="51" alt="image" src="https://github.com/user-attachments/assets/8e58280f-e9b8-4e95-9c5b-47883ce7847d" />
+
+**10. Step ten**
+ 
+* Run the code below after replacing ZZZZ with output in step 8 and key with phosphate_key as done in step 9 and 7zfilename with actual encrypted 7z file..
+
+#cmd <- paste0("7z e -p", httr2::secret_decrypt("ZZZZ", "key"), " ", 7zfilename)
+
+`cmd <- paste0("7z e -p", httr2::secret_decrypt("PuBdKrSVxb7Nw0KhXbihSE6gdQyYycVrTcUGKQ0hjA","study_key"), " ", "test.7z")`
+
+#To extract the file run the code below:
+
+`system(cmd)`
+#output below;
+
+<img width="940" height="537" alt="image" src="https://github.com/user-attachments/assets/b904f39a-2241-4469-a10d-3ef8fa0cce92" />
+
+Don’t about the error, if you followed the steps correctly you see the new file being added to the files window list in R. In this case, 
+
+“example_scan_data_xlsx” was added.
+
+##Delete extracted files ASAP once they are read into R
+
+`unlink("example_scan_data.xlsx")`
+
+**Reference**
+
+#1. [(https://httr2.r-lib.org/reference/secrets.html)](url)
+
+#2. Simon Bond
+
+###Copy and paste the code below and follow the instructions above
+
+#To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
+
+#To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
+
+####---- set up file use once ----#####
+
+#usethis::edit_r_environ(scope="user")
+
+#the .Renviron  is in your /home directory within your instance of Rocker.
+
+#It should not be on the shared group drive.  If you work in multiple locations
+
+#you'll need to manually copy-paste between locations/drives
+
+#httr2::secret_make_key()
+
+#type in  ,  where XXXX is the output from the line above
+
+#study_key= XXXXXX
+
+#ctrl-s
+
+#In the terminal window run
+
+#Update package lists
+#sudo apt install p7zip-full ##run this only if you installing for the first time
+
+#sudo apt update
+
+#Verify installation
+
+#7z --version
+
+#to get 7z extraction tool.
+##DELETE THIS From the File once you have run .  You must not save the actual password value directly
+##You can replace study in study_key with the name of the study for easy remembering 
+##This example below is when you have encrypted file, use one if you just have one encrypted file
+#httr2::secret_encrypt("password_file1", "study_key1")
+#httr2::secret_encrypt("password_file2", "study_key2")
+##DELETE DELETE DELETE #
+#copy the outputs into code that uses the "password_file1"  values
+#You can/must save the values of outputs from httr2::secret_encrypt()
+##------ code to use in regular wokr  ----##
+##You can first create a temporal directory if you are dealing with blinded data
+#tmp_dir <- tempdir()
+#cmd <- paste0("7z e -p\"", httr2::secret_decrypt("ZZZZZZ", "study_key1"), "\" -o",tmp_dir," '", normalizePath(filepath),"7zfilename'")
+##This decrypts the encrypted file
+#system(cmd)
+#check the filenames created
+#dir(tmp_dir)
+#Read the dataset to your directory or temporal directory in case of blinded data
+#data <-read.csv(file=file.path(tmp_dir, "7zfilename"))
+##Delete extracted files ASAP once they are read into R
+unlink(tmp_dir, recursive=TRUE)
+
+
+
+
 
 
