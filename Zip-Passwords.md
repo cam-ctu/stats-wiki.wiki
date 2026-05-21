@@ -117,6 +117,8 @@ Don’t about the error, if you followed the steps correctly you see the new fil
 
 #2. Simon Bond
 
+#3. Hudson Mumbole
+
 ###Copy and paste the code below and follow the instructions above
 
 #To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
