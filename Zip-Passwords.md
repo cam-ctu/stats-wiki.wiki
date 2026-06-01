@@ -89,28 +89,38 @@ In the terminal window within R run the code below to get 7z extraction tools
 <img width="940" height="51" alt="image" src="https://github.com/user-attachments/assets/8e58280f-e9b8-4e95-9c5b-47883ce7847d" />
 
 **10. Step ten**
+
  * Create a temporary directory
+
 `tmp_dir <- tempdir()`
+
 * Run the code below after replacing ZZZZ with the output in step 8 and key with phosphate_key as done in step 9 and 7zfilename with the actual encrypted 7z file..
+
 ##cmd <- paste0("7z e -p\"", httr2::secret_decrypt("ZZZZZZ", "study_key1"), "\" -o",tmp_dir," '", normalizePath(filepath),"7zfilename'")
-# Decrypt a password-protected file and save it in the temporary directory
+
+#Decrypt a password-protected file
+
 `cmd <- paste0("7z e -p\"",httr2::secret_decrypt("PuBdKrSVxb7Nw0KhXbihSE6gdQyYycVrTcUGKQ0hjA", "study_key"),"\" -o", tmp_dir," '",normalizePath(filepath) "/test.7z'")`
-#To extract the file run the code below:
+
+#To extract the file, run the code below:
+
 `system(cmd)`
+
 #output below;
 
 <img width="940" height="537" alt="image" src="https://github.com/user-attachments/assets/b904f39a-2241-4469-a10d-3ef8fa0cce92" />
 
 Don’t worry about the error; if you followed the steps correctly, you will see the new file being added to the files window list in R. In this case, 
 
-“example_scan_data_xlsx” was added.
+“example_scan_data_.xlsx” was added.
+
 #check the filenames created
 
 `dir(tmp_dir)`
 
 #Read the dataset to your directory or temporal directory in case of blinded data
 
-`data <-read.csv(file=file.path(tmp_dir, "7zfilename"))`
+`data <- read.xlsx(file = file.path(tmp_dir, "example_scan_data_.xlsx"))`
 
 ##Delete extracted files ASAP once they are read into R
 
