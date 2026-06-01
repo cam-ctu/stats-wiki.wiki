@@ -118,7 +118,7 @@ Don’t worry about the error; if you followed the steps correctly, you will see
 
 `dir(tmp_dir)`
 
-#Read the dataset to your directory or temporal directory in case of blinded data
+#Read the dataset depending on the format to your directory or temporal directory in case of blinded data
 
 `data <- read.xlsx(file = file.path(tmp_dir, "example_scan_data_.xlsx"))`
 
