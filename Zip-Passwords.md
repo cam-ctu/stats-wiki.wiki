@@ -120,7 +120,7 @@ Don’t about the error, if you followed the steps correctly you see the new fil
 #3. Hudson Mumbole
 
 ###Copy and paste the code below and follow the instructions above
-
+```
 #To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
 
 #To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
@@ -195,7 +195,7 @@ Don’t about the error, if you followed the steps correctly you see the new fil
 ##Delete extracted files ASAP once they are read into R
 
 unlink(tmp_dir, recursive=TRUE)
-
+```
 
 
 
