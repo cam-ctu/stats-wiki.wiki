@@ -137,7 +137,6 @@ Don’t worry about the error; if you followed the steps correctly, you will see
 
 ###Copy and paste the code below and follow the instructions above
 ```
-#To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
 
 #To run this script please follow the instruction in the accompanying word document named "steps for handling passwords and zip_7z  files in R.doc"
 
