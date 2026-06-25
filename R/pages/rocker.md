@@ -36,7 +36,7 @@ An announcement will be made to ensure that the [repository](https://github.com/
 
 At that point you need to:
 
-1. edit `compose.yaml` line 4 `image: shug0131/cctu:X.Y.Z` where X,Y,Z change. Currently it's 4.5.2 
+1. edit `compose.yaml` line 4 `image: shug0131/cctu:X.Y.Z` where X,Y,Z change. Currently it's 4.6.0 
 2. Command line in the docker folder
 
 ```
