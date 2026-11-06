@@ -70,8 +70,8 @@ On a regular basis over night  it
 Look at the files that have changed and in most cases just accept it. Simon get's emailed notifications of these steps.
 * Images will be rebuilt as needed through github actions
 * A few of the scripts copied from [rocker](https://github.com/rocker-org/rocker-versioned2) are edited to produce our in-house version
-So do be aware of this by looking at [repo update](https://github.com/cam-ctu/rocker_edit/blob/master/.github/workflows/repo_update.yml) to see
-which files have `-master` or `-edit` appended. And then consider if you need to make manual edits.
+So do be aware of this by looking at [repo update](https://github.com/cam-ctu/rocker_edit/blob/master/.github/workflows/repo_update.yml) to see which files have `-master` or `-edit` appended. And then consider if you need to make manual edits.
+* Have a look at [Edit](https://github.com/cam-ctu/rocker_edit/wiki/Edits) to see a detailed listing of the edited files, and a comparison to the original.  If the original changes with a repo_update then you may need to transfer this change manually to the edited version.
 * Sometimes bugs arise, in the github actions, so compare to see what is happening in the [rocker](https://github.com/rocker-org/rocker-versioned2) actions and maybe raise issues.
 
 # Testing of R
