@@ -53,7 +53,8 @@ See  /mnt/uni/STATISTICS/NON STUDY FOLDER/Guidelines/renv_cctu.pdf for advice.
 
 For each project that is using renv, follow these steps.
 
-* inside R run `> options(repos=Sys.getenv("CRAN"))`  and copy that line in to `.Rprofile` file
+* inside R run `> options(repos=Sys.getenv("CRAN"))`  a
+* copy that line in to `.Rprofile` file, after  the `rsource("renv/activate.R")` line, as the order does matter here!
 *  `> renv::install()`
 * `> renv::snapshot()`
 * check if anything else is suggest with `> renv::status()`
