@@ -22,7 +22,7 @@ THis is the hardest part. Generally you want to remove a file from ever having e
 * Close github desktop and work on command line
 * Need the jar file to live at the level above the repo folder 
 ```
-> java –jar bfg-1.14.0.jar –delete-files filename  repo_folder
+> java -jar bfg-1.14.0.jar --delete-files filename  repo_folder
 > cd repo_folder
 > git reflog expire --expire=now --all && git gc --prune=now --aggressive
 > git push --force
